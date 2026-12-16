@@ -12,7 +12,7 @@
 
 Stack: Vercel Serverless Functions · `@ar.io/sdk` · Cloudflare Pages · vanilla JS (no framework)
 
->Abstract: The core of this project is an API that serves as one of several fallback mechanisms designed to eliminate reliance on absolute URLs when resolving ar:// URIs on the Arweave network. By querying the Arweave Gateway Registry (GAR) in real time via the AR.IO SDK, the API provides information not only on active gateways but also on their performance based on three criteria, ensuring content resolution across the network (provided AR.IO remains operational). In this latest release, v1.0.0, we added functionality to track how many gateways serve data, with the status check available in the DATA column.
+>Abstract: The core of this project is an API that serves as one of several fallback mechanisms designed to eliminate reliance on absolute URLs when resolving ar:// URIs on the Arweave network. By querying the Arweave Gateway Registry (GAR) in real time via the AR.IO SDK, the API provides information not only on active gateways but also on their performance based on three criteria, ensuring content resolution across the network (provided AR.IO remains operational). In this latest release, v1.1.0, we added functionality to track how many gateways serve data, with the status check available in the DATA column.
 
 - [ARWEAVE: AR.IO Gateways Monitor via @ar.io/sdk](#arweave-ario-gateways-monitor-via-ariosdk)
     - [Why this exists](#why-this-exists)
