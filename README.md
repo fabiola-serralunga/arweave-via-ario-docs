@@ -1,5 +1,7 @@
 # ARWEAVE: AR.IO Gateways Monitor via @ar.io/sdk — v1.1.0
 *Portfolio project by Fabiola Serralunga*
+>Update — December 2026.
+>Still Here. Currently: building on HyperBEAM (or a rough equivalent) and waiting for Permaweb Names.
 
 
 > Live observability for the AR.IO Arweave Gateway Registry — tracking how many 'registered' gateways are actually online and which ones are actively serving data?
@@ -35,18 +37,30 @@ Stack: Vercel Serverless Functions · `@ar.io/sdk` · Cloudflare Pages · vanill
 
 Arweave promises 200 years of permanence—and researching their business model, I honestly believe them. But permanence is only half the deal: data is worth exactly as much as your ability to retrieve it in a minute, tomorrow morning, in fifty years, or in 200 years. Until now, for an ordinary user like myself, the access layer—the gateways—was where that promise lived or died. 
 
-I say 'until now' because the big news is that the HyperBEAM / AO Era has arrived: Arweave is the 'hard drive' and the 'raw index.' The browser (via AO) is the 'brain.
+I say 'until now' because the big news is that the HyperBEAM / AO Era has arrived: Arweave is the 'hard drive' and the 'raw index.' The browser (via AO) is the 'brain.'
 
-As of today, October 5, 2026, a significant gap remains between the AO Team’s architectural vision and the developer-ready tooling accessible via a simple npm install.
 
-Immature / non-public SDK: While the AO and HyperBEAM teams are developing the framework, the client-side libraries needed for a browser to execute "Sovereign GraphQL" —converting queries into offsets, decompressing 9.5-byte payloads, and verifying Merkle proofs via WASM— have not yet reached a stable, production-ready standard.
+>Update — December 2026.
+>Still Here. Currently: building on HyperBEAM (or a rough equivalent) and waiting for Permaweb Names.
 
-Browser constraints: Handling a 622 GiB index, even sliced into 0.5 MB chunks, requires sophisticated memory orchestration (using WebAssembly, Web Workers, and IndexedDB) to avoid main-thread blocking or browser crashes.
+<br>
 
-Adoption overhead: Browser extension injection is strictly contingent on whether the user has the extension installed in the first place.
+> **19/12/2026 Fortunately, I no longer assert this.**
+> ↓ ↓ ↓ ↓ ↓ ↓
+> 
+~~As of today, October 5, 2026, a significant gap remains between the AO Team’s architectural vision and the developer-ready tooling accessible via a simple npm install.~~
+~~Immature / non-public SDK: While the AO and HyperBEAM teams are developing the framework, the client-side libraries needed for a browser to execute "Sovereign GraphQL" —converting queries into offsets, decompressing 9.5-byte payloads, and verifying Merkle proofs via WASM— have not yet reached a stable, production-ready standard.~~
 
-However, until we adopt and test this approach in development, it is wise to continue using a fallback system to obtain active gateways for a while.
+~~Browser constraints: Handling a 622 GiB index, even sliced into 0.5 MB chunks, requires sophisticated memory orchestration (using WebAssembly, Web Workers, and IndexedDB) to avoid main-thread blocking or browser crashes.~~
 
+~~Adoption overhead: Browser extension injection is strictly contingent on whether the user has the extension installed in the first place.~~
+
+~~However, until we adopt and test this approach in development, it is wise to continue using a fallback system to obtain active gateways for a while.~~
+
+<br>
+
+> **19/12/2026 But I still have to use this:**
+> ↓ ↓ ↓ ↓ ↓ ↓
 ### What is the Arweave Gateways Monitor
 The core of this project is an API that serves as one of several fallback mechanisms designed to eliminate reliance on absolute URLs when resolving ar:// URIs on the Arweave network. By querying the Arweave Gateway Registry (GAR) in real time via the AR.IO SDK, the API provides information not only on active gateways but also on their performance based on three criteria, ensuring content resolution across the network (provided AR.IO remains operational).
 
