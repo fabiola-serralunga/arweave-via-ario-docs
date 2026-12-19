@@ -1,4 +1,4 @@
-# ARWEAVE: AR.IO Gateways Monitor via @ar.io/sdk — v1.1.0
+# ARWEAVE: AR.IO Gateways Monitor via @ar.io/sdk — v2.0.0
 *Portfolio project by Fabiola Serralunga*
 >Update — December 2026.
 >Still Here. Currently: building on HyperBEAM (or a rough equivalent) and waiting for Permaweb Names.
